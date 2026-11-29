@@ -11,20 +11,27 @@ One page, one day: a newspaper front page that sums up the world news of
 
 ## What's on the page
 
-- A lead story (Spain's snap election) plus thirteen reported stories across
-  Europe, the Middle East, Asia, the Americas and world sport — Netanyahu's
-  unity offer to Eisenkot, the Kunar school blast, the Ukraine drone night,
-  Pakistan's deployment to Saudi Arabia, the Hormuz tanker claim, El Niño
-  flooding in Peru and Ecuador, Myanmar's airstrike toll, China's Taiwan
-  message, the Swiss arms-export referendum, Duterte's ICC trial, the UN
-  hunger warning, Iraq's IS sentences, Mexico's hotline row and Márquez's
-  retirement.
-- A "More of Sunday" index strip with twelve further dated stories, each
-  credited to its wire or official source.
-- Every story carries an evidence label — OFFICIAL, CONFIRMED, REPORTED or
-  CLAIM — so a claim is never dressed up as a fact.
-- Date discipline: every story happened, or was first reported, on Sunday
-  29 November 2026.
+**35 dated stories**, numbered and sourced, in a single 1024x1024 image.
+
+- Fifteen stories up top with headlines and short bodies: Spain's snap
+  election leads, then Jerusalem, Taipei, Beijing, Asadabad, Kyiv, Riyadh,
+  Hormuz, the El Niño floods, Myanmar, Bern, The Hague, the UN hunger
+  warning, Baghdad and Valencia.
+- A dot-grid world map — "WHERE IT HAPPENED" — with numbered pins tying the
+  big stories to their places.
+- Twenty more dated stories in the index strip below, each one line with its
+  source: Krasnodar, Tirana, Gaza City, Los Angeles, Melbourne, El Hierro,
+  Bucharest, Moscow, Ottawa-Manila, Comayagua, Tbilisi, San Juan, Wellington,
+  Bologna, New York, Mexico City, Washington, Kyiv, Kinshasa and Wichita.
+- A stat strip on the masthead: 35 dated stories, 9 regions, 13 fields,
+  every story sourced, every claim labelled.
+- Every story carries an evidence label — OFFICIAL (an agency or UN
+  statement), CONFIRMED (several wires agree), REPORTED (one side's account)
+  or CLAIM (unverified, printed as a claim, never as fact).
+- A DATE CHECK box fences the day: the Kuwait drone-debris deaths and the UK
+  net-migration figures (both Thursday 26), Taiwan's Saturday voting day and
+  Spain's October election call are named and excluded — only what happened,
+  or was first reported, on Sunday 29 November is counted.
 
 ## How it is built
 
